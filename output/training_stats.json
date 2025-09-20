@@ -1,0 +1,26 @@
+{
+  "train_losses": [
+    0.20997983377248303,
+    0.1128659976930988
+  ],
+  "train_accuracies": [
+    92.83355428246769,
+    96.08505752568534
+  ],
+  "val_losses": [
+    0.14478368483685458,
+    0.13990620744270957
+  ],
+  "val_accuracies": [
+    95.00023673121538,
+    95.41925098243455
+  ],
+  "final_train_accuracy": 96.08505752568534,
+  "final_val_accuracy": 95.41925098243455,
+  "class_encoding": {
+    "Entertainment": 0,
+    "Business": 1,
+    "Health": 2,
+    "Science": 3
+  }
+}

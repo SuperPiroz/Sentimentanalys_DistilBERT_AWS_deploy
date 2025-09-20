@@ -1,0 +1,64 @@
+# Python virtual environment
+venv/
+env/
+ENV/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Large data files
+*.csv
+*.tsv
+*.json
+data/*.csv
+data/*.tsv
+
+# Model files and checkpoints
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.h5
+*.hdf5
+*.model
+*.joblib
+*.pkl
+*.pickle
+
+# AWS and SageMaker specific
+.aws/
+.sagemaker/
+*.tar.gz
+
+# Logs
+logs/
+*.log
+load-testing/*.gz
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Keep specific output files for reference
+!output/confusion_matrix.csv
+!output/training_stats.json
